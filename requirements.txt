@@ -1,0 +1,7 @@
+langchain-community==0.0.1
+langchain-groq==0.0.1
+dotenv==1.0.0
+sqlalchemy==2.0.20
+pydantic==2.10.9
+fastapi==0.111.1
+uvicorn==0.30.0
